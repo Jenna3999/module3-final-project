@@ -908,6 +908,11 @@ PRICING ↓
     color: #f7fafc;
 }
 
+.plan:nth-child(2) .plan__middle {
+    border-top: 2px solid rgb(102, 126, 234);
+    border-bottom: px solid rgb(102, 126, 234);
+}
+
 .plan:nth-child(odd) .plan__name,
 .plan:nth-child(odd) .plan__price, 
 .plan:nth-child(odd) .plan__target {
@@ -916,6 +921,12 @@ PRICING ↓
 
 .plan:nth-child(odd) .plan__duration {
     color: #a0aec0;
+}
+
+.plan:nth-child(3) .plan__stripe,
+.plan:nth-child(3) .plan__button {
+    color: #f7fafc;
+    background: linear-gradient( 115deg, rgb(245, 101, 101) 0%, rgb(254, 178, 178) 100% );
 }
 
 .plan:nth-child(1) .plan__middle,
@@ -933,7 +944,7 @@ PRICING ↓
     display: flex;
     flex-wrap: wrap;
     position: relative;
-    flex-direction: row;
+    gap: 2rem;
     width: 100%;
     justify-content: space-between;
 }
@@ -942,14 +953,14 @@ PRICING ↓
     position: relative;
     margin-top: 4rem;
     display: flex;
-    width: calc(100%/3);
+    width: calc((100% - 4rem) / 3);
     max-width: 24rem;
     flex-direction: column;
     border-radius: 0.5rem;
     background-color: #fff;
     padding-left: 2rem;
     padding-right: 2rem;
-    margin-right: 2rem;
+    /* margin-right: 2rem; */
     padding-top: 0.5rem;
     text-align: center;
     color: #1a202c;
@@ -1033,6 +1044,7 @@ PRICING ↓
     padding-bottom: 1rem;
     font-size: 0.875rem;
     letter-spacing: 0.05em;
+    cursor: pointer;
 }
 
 .plan__button:hover {
