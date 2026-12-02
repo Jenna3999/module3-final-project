@@ -938,7 +938,7 @@ PRICING ↓
 
 .plan:nth-child(2) .plan__middle {
     border-top: 2px solid rgb(102, 126, 234);
-    border-bottom: px solid rgb(102, 126, 234);
+    border-bottom: 2px solid rgb(102, 126, 234);
 }
 
 .plan:nth-child(odd) .plan__name,
@@ -1579,12 +1579,11 @@ MOBILE RESPONSIVENESS ↓
     #pricing .section__title {
         font-size: 36px;
     }
-    }
     .features {
         max-width: 768px;
     }
     .feature {
-        width: calc(50%)
+        width: calc(50%);
     }
     .feature__row {
         padding: 32px 8px;
@@ -1599,8 +1598,6 @@ MOBILE RESPONSIVENESS ↓
     .section__title {
         font-size: 36px;
     }
-    .section__para {
-        font-size: 16px;
     .quality__description {
         margin-right: 0px;
         padding-right: 48px;
@@ -1622,6 +1619,8 @@ MOBILE RESPONSIVENESS ↓
         align-items: center;
     }
     .plan {
+        width: 100%;
+        max-width: 24rem;
         margin-right: 0px;
     }
     .plan__bottom {
@@ -1658,7 +1657,7 @@ MOBILE RESPONSIVENESS ↓
         flex-direction: column;
         align-items: center;
     }
-    .quality__description, .quality__img--wrapper, .steps__description, .steps__img--wrapper, values__description, .values__img, .testimonials__description, .testimonials__img {
+    .quality__description, .quality__img--wrapper, .steps__description, .steps__img--wrapper, .values__description, .values__img, .testimonials__description, .testimonials__img {
         width: 100%;
         max-width: 448px;
     }
@@ -1728,7 +1727,7 @@ MOBILE RESPONSIVENESS ↓
         line-height: 1.5;
     }
     #features .section__title,
-    #pricing .section__title, {
+    #pricing .section__title {
         font-size: 36px;
     }
     .feature__row {
